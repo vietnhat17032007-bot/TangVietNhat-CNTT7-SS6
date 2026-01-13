@@ -1,0 +1,70 @@
+.header{
+    background-color: #f0f9ff;
+    text-align: center;
+}
+.h1{
+    color: #0f766e;
+    background-color: #ccfbf1;
+}
+.title{
+    background-color: #e0f2fe;
+}
+.title1{
+    text-decoration: none;
+    color: #0369aa;
+    font-weight: 700;
+    margin-right: 5px;
+    font-size: 18px;
+}
+.title1:hover{
+    color: white;
+    background-color: #0284c7;
+}
+.main{
+    background-color: #f0f9ff;
+}
+.img{
+    text-align: center;
+}
+.paragraph{
+    background-color: white;
+}
+.h2{
+    color: #155e75;
+}
+.li:hover{
+    background-color: #dbeafe;
+    color: #0e537e;
+}
+.footer{
+    background-color: #0f766e;
+    color: white;
+    text-align: center;
+}
+.tabletitle{
+    background-color: #bae6fd;
+    color: #0772b7;
+}
+.tablerow:hover{
+    background-color: #e0f2fe;
+}
+.form{
+    text-align: center;
+}
+.submit{
+    background-color: #0ea5a4;
+    color: white;
+    font-weight: bold;
+    font-size: 18px;
+}
+.submit:hover{
+    background-color: #0e726a;
+}
+.label{
+    color: #134e4a;
+    font-weight: bold;
+}
+.select:focus{
+    background-color: #ecfeff;
+}
+
